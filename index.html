@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fort Bonifacio Faith Baptist Center</title>
+    
+    <!-- Font Awesome (For Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: Outfit (Modern Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="window.scrollTo(0,0)">
+                <!-- Replace with your actual logo file -->
+                <img src="images/FBFBC_Logo.png" alt="Logo" class="logo-img">
+                <div class="logo-text-container">
+                    <span class="logo-main">Fort Bonifacio</span>
+                    <span class="logo-sub">Faith Baptist Center</span>
+                </div>
+            </div>
+
+            <!-- Desktop Links -->
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#ministries">Ministries</a>
+                <a href="#services">Services</a>
+                <a href="#events">Events</a>
+            </div>
+            <a href="#social" class="nav-cta btn">Contact Us</a>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Content -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#ministries">Ministries</a>
+            <a href="#services">Services</a>
+            <a href="#events">Events</a>
+            <a href="#contact" style="color: var(--color-sky);">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Static Initial Content) -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://scontent.fmnl3-4.fna.fbcdn.net/v/t39.30808-6/526693751_122186625986318856_1941435709076550586_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=f727a1&_nc_ohc=J8VimXi99wkQ7kNvwHTRlZc&_nc_oc=AdnDFWNLaqxUU5LY6iACjhMbobFI1uY3mr7X8V0XfM81ow475J_OVjUiSZc8fCXIjTM&_nc_zt=23&_nc_ht=scontent.fmnl3-4.fna&_nc_gid=56IKRZ_7qWhbuW6SEPYfGQ&oh=00_AfhfXkm-qYjpHW2pzuUpbdXn3gSVqxbPpLkOGN6hO0u3Mw&oe=6924A7E6" alt="Church">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content fade-in-up">
+
+            <h1 class="hero-title">Faith. Family.<br><span class="text-sky">Fort Bonifacio.</span></h1>
+            <p class="hero-subtitle">A place to belong, a place to believe. Join us as we grow in faith and serve our community in the heart of the city.</p>
+            
+            <div class="hero-actions">
+                <a href="#services" class="btn btn-primary">Join a Service</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+
+            <div class="verse-card fade-in-up">
+                <i class="fa-solid fa-quote-left text-sky" style="font-size: 1.5rem; margin-bottom: 10px;"></i>
+                <p style="font-style: italic; margin-bottom: 10px;">"For where two or three gather in my name, there am I with them."</p>
+                <span class="text-soft" style="font-size: 0.8rem; font-weight: 700; letter-spacing: 1px;">— MATTHEW 18:20</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Content Container -->
+    <!-- This is where JavaScript will inject about.html, ministries.html, etc. -->
+    <div id="dynamic-content">
+        <!-- Content loads here -->
+    </div>
+
+    <!-- Loading Sentinel (Trigger Point) -->
+    <div id="scroll-sentinel" style="height: 50px; width: 100%;"></div>
+
+    <!-- Loading Indicator -->
+    <div id="loading-indicator" style="text-align: center; padding: 20px; display: none;">
+        <i class="fa-solid fa-circle-notch fa-spin text-sky" style="font-size: 2rem;"></i>
+    </div>
+
+    <!-- Modal Structure (Shared across all dynamically loaded sections) -->
+    <div id="infoModal" class="modal-overlay" onclick="closeModal(event)">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModalDirectly()">&times;</button>
+            <div class="modal-img-container">
+                <img id="modalImg" src="" alt="Detail Image">
+            </div>
+            <div class="modal-body">
+                <h3 id="modalTitle" class="modal-title">Title Here</h3>
+                <p id="modalDesc" class="modal-description">Description goes here...</p>
+                <div class="modal-details">
+                    <h4>Details</h4>
+                    <p id="modalDetailsText" style="color: var(--color-white); font-size: 0.9rem;">Extra info...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="logo" style="margin-bottom: 1.5rem;">
+                    <!-- Footer Logo Placeholder -->
+                    <img src="images/FBFBC_Logo2.png" alt="Logo" style="width: 200px; height: auto;">
+                </div>
+                <p style="color: var(--color-gray); font-size: 0.95rem; max-width: 300px; line-height: 1.8;">
+                    Proclaiming the truth of the Bible, fostering a community of faith, and serving the city with the love of Christ.
+                </p>
+            </div>
+
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--color-white);">Quick Links</h4>
+                <ul class="footer-links" style="list-style: none;">
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#ministries">Ministries</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 style="margin-bottom: 1.5rem; color: var(--color-white);">Service Times</h4>
+                <ul class="footer-services" style="list-style: none;">
+                    <li><span class="text-sky" style="font-weight: 600;">Sun 9:00 AM</span> - Worship</li>
+                    <li><span class="text-sky" style="font-weight: 600;">Fri 07:00 PM</span> - Prayer Meeting</li>
+                    <li><span class="text-sky" style="font-weight: 600;">Sat 04:00 PM</span> - Church Cleaning</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center" style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 2rem;">
+            <p style="font-size: 0.85rem; color: #6b7280;">&copy; 2025 Fort Bonifacio Faith Baptist Center. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <!-- Logic Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>

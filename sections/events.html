@@ -1,0 +1,170 @@
+<section id="events" class="section-padding">
+    <div class="container">
+        <div class="events-header fade-in-up">
+            <div>
+                <span class="section-label">Calendar</span>
+                <h2 class="section-title">Upcoming Events</h2>
+            </div>
+            <!-- Button to trigger Past Events -->
+            <button id="viewPastEventsBtn" class="btn-text">View Past Events</button>
+        </div>
+
+        <div class="events-grid">
+            <!-- Event 1 -->
+            <div class="event-card fade-in-up"
+                 onclick="openModal(this)"
+                 data-title="Bayanihan Fellowship 3"
+                 data-desc="Join us at the church for Cleaning and fellowship with the whole church family."
+                 data-img="https://scontent.fmnl3-1.fna.fbcdn.net/v/t39.30808-6/584176592_122199497480318856_2065622185454951962_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=f727a1&_nc_ohc=0rq2TztPYQ8Q7kNvwFHGkMp&_nc_oc=Adnfd70YW8p1srp1Z4VfGAi5vF9qVS6_PTz5XoiMcbZ_-h8e7kvXtIBZ3pKC9JeMchg&_nc_zt=23&_nc_ht=scontent.fmnl3-1.fna&_nc_gid=UQGIlMIFVrTozsL5KKAJxw&oh=00_AfjRnpB47uRXSDJqaS7Y-mEjaIPOyc7VJPgTtEhqZo79VA&oe=6924C462"
+                 data-details="Location: FBFBC<br>Time: 1:30PM<br>Bring: Extra shirt, Water Bottle">
+                <div class="event-image">
+                    <img src="https://scontent.fmnl3-1.fna.fbcdn.net/v/t39.30808-6/584176592_122199497480318856_2065622185454951962_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=f727a1&_nc_ohc=0rq2TztPYQ8Q7kNvwFHGkMp&_nc_oc=Adnfd70YW8p1srp1Z4VfGAi5vF9qVS6_PTz5XoiMcbZ_-h8e7kvXtIBZ3pKC9JeMchg&_nc_zt=23&_nc_ht=scontent.fmnl3-1.fna&_nc_gid=UQGIlMIFVrTozsL5KKAJxw&oh=00_AfjRnpB47uRXSDJqaS7Y-mEjaIPOyc7VJPgTtEhqZo79VA&oe=6924C462" alt="Picnic">
+                    <div class="date-badge">
+                        <span class="date-month">Nov</span>
+                        <span class="date-day">23</span>
+                        <span class="date-year">2025</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3>Bayanihan Fellowship</h3>
+                    <p class="text-gray" style="font-size: 0.9rem;">Join us at the church for Cleaning and fellowship with the whole church family. Bring a dish to share!</p>
+                    <div class="event-meta">
+                        <i class="fa-regular fa-clock" style="margin-right: 8px;"></i> 1:30 PM 
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="event-card fade-in-up"
+                 onclick="openModal(this)"
+                 data-title="Bayanihan Fellowship 4"
+                 data-desc="Join us at the church for Cleaning and fellowship with the whole church family."
+                 data-img="https://scontent.fmnl3-1.fna.fbcdn.net/v/t39.30808-6/584176592_122199497480318856_2065622185454951962_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=f727a1&_nc_ohc=0rq2TztPYQ8Q7kNvwFHGkMp&_nc_oc=Adnfd70YW8p1srp1Z4VfGAi5vF9qVS6_PTz5XoiMcbZ_-h8e7kvXtIBZ3pKC9JeMchg&_nc_zt=23&_nc_ht=scontent.fmnl3-1.fna&_nc_gid=UQGIlMIFVrTozsL5KKAJxw&oh=00_AfjRnpB47uRXSDJqaS7Y-mEjaIPOyc7VJPgTtEhqZo79VA&oe=6924C462"
+                 data-details="Location: FBFBC<br>Time: 1:30PM<br>Bring: Extra shirt, Water Bottle">
+                <div class="event-image">
+                    <img src="https://scontent.fmnl3-1.fna.fbcdn.net/v/t39.30808-6/584176592_122199497480318856_2065622185454951962_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=f727a1&_nc_ohc=0rq2TztPYQ8Q7kNvwFHGkMp&_nc_oc=Adnfd70YW8p1srp1Z4VfGAi5vF9qVS6_PTz5XoiMcbZ_-h8e7kvXtIBZ3pKC9JeMchg&_nc_zt=23&_nc_ht=scontent.fmnl3-1.fna&_nc_gid=UQGIlMIFVrTozsL5KKAJxw&oh=00_AfjRnpB47uRXSDJqaS7Y-mEjaIPOyc7VJPgTtEhqZo79VA&oe=6924C462" alt="Picnic">
+                    <div class="date-badge">
+                        <span class="date-month">Nov</span>
+                        <span class="date-day">30</span>
+                        <span class="date-year">2025</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3>Bayanihan Fellowship</h3>
+                    <p class="text-gray" style="font-size: 0.9rem;">Join us at the church for Cleaning and fellowship with the whole church family. Bring a dish to share!</p>
+                    <div class="event-meta">
+                        <i class="fa-regular fa-clock" style="margin-right: 8px;"></i> 1:30 PM 
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="event-card fade-in-up" style="transition-delay: 0.2s;"
+                 onclick="openModal(this)"
+                 data-title="Kids Christmas Celebration"
+                 data-desc="Our choir presents a musical celebration of the birth of our Savior. A wonderful event to invite friends and family to."
+                 data-img="images/kids.jpeg"
+                 data-details="Location: FBFBC">
+                <div class="event-image">
+                    <img src="images/kids.jpeg" alt="Christmas">
+                    <div class="date-badge">
+                        <span class="date-month">Dec</span>
+                        <span class="date-day">07</span>
+                        <span class="date-year">2025</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3>Kids Christmas Celebration</h3>
+                    <p class="text-gray" style="font-size: 0.9rem;">A Christmas Celebration for the kids.</p>
+                    <div class="event-meta">
+                        <i class="fa-regular fa-clock" style="margin-right: 8px;"></i> 02:00 PM
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 4 -->
+            <div class="event-card fade-in-up" style="transition-delay: 0.2s;"
+                 onclick="openModal(this)"
+                 data-title=" Christmas Celebration"
+                 data-desc="Our choir presents a musical celebration of the birth of our Savior. A wonderful event to invite friends and family to."
+                 data-img="images/christmas.jpeg"
+                 data-details="Location: FBFBC">
+                <div class="event-image">
+                    <img src="images/christmas.jpeg" alt="Christmas">
+                    <div class="date-badge">
+                        <span class="date-month">Dec</span>
+                        <span class="date-day">14</span>
+                        <span class="date-year">2025</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3> Christmas Celebration</h3>
+                    <p class="text-gray" style="font-size: 0.9rem;">A Christmas Celebration.</p>
+                    <div class="event-meta">
+                        <i class="fa-regular fa-clock" style="margin-right: 8px;"></i> 01:30 PM
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 5 -->
+            <div class="event-card fade-in-up" style="transition-delay: 0.2s;"
+                 onclick="openModal(this)"
+                 data-title="National Baptist Day"
+                 data-desc="Our choir presents a musical celebration of the birth of our Savior. A wonderful event to invite friends and family to."
+                 data-img="images/nationalbatistday.jpeg"
+                 data-details="Location: TBA">
+                <div class="event-image">
+                    <img src="images/nationalbatistday.jpeg" alt="National Baptist Day">
+                    <div class="date-badge">
+                        <span class="date-month">Jan</span>
+                        <span class="date-day">08</span>
+                        <span class="date-year">2026</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3>National Baptist Day</h3>
+                    <p class="text-gray" style="font-size: 0.9rem;">A National Baptist Day Celebration.</p>
+                    <div class="event-meta">
+                        <i class="fa-regular fa-clock" style="margin-right: 8px;"></i> TBA
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Hidden Past Events Container -->
+        <div id="pastEventsContainer" class="past-events-section hidden">
+            <div class="text-center" style="margin-bottom: 2rem;">
+                <h3 style="color: var(--color-soft);">Past Events Archive</h3>
+                <p style="color: var(--color-gray); font-size: 0.9rem;">Take a look back at what God has done.</p>
+            </div>
+                <p style="text-align: center;">Contents will be available soon.</p>
+            <div class="events-grid">
+
+                <!-- Past Event Template
+                <div class="event-card past"
+                     onclick="openModal(this)"
+                     data-title="Back to School Bash"
+                     data-desc="Blessing the students before classes start with school supplies and prayer."
+                     data-img="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=1000&auto=format&fit=crop"
+                     data-details="<div class='fb-embed-placeholder' style='text-align: center; border: 1px solid rgba(255,255,255,0.1); padding: 1rem; border-radius: 8px; background: rgba(24, 119, 242, 0.1);'><p style='margin-bottom: 10px; font-size: 0.9rem; color: #ccc;'>See the highlights on Facebook:</p><a href='https://www.facebook.com' target='_blank' style='display: inline-flex; align-items: center; gap: 10px; background-color: #1877F2; color: white; padding: 10px 20px; border-radius: 50px; text-decoration: none; font-weight: bold; transition: background 0.3s;' onmouseover='this.style.backgroundColor=&quot;#145dbf&quot;' onmouseout='this.style.backgroundColor=&quot;#1877F2&quot;'><i class='fa-brands fa-facebook-f'></i> View Post</a></div>">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=1000&auto=format&fit=crop" alt="Back to School">
+                        <div class="date-badge" style="background: #ccc;">
+                            <span class="date-month">Jul</span>
+                            <span class="date-day">20</span>
+                            <span class="date-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Back to School Bash</h3>
+                        <p class="text-gray" style="font-size: 0.9rem;">Blessing the students before classes start.</p>
+                    </div>
+                </div>
+                -->
+
+            </div>
+        </div>
+
+    </div>
+</section>
